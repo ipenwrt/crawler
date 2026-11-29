@@ -570,10 +570,13 @@ http://latency-test.skk.moe
 http://leviko-al2299.shopingggg.ir:43558
 http://leviko-al6761.shopingggg.ir:43558
 http://leviko-ch0140.shopingggg.ir:19999
+http://leviko-ch0322.shopingggg.ir:19999
 http://leviko-ch4470.shopingggg.ir:19999
+http://leviko-ch7340.shopingggg.ir:19999
 http://leviko-ch9924.shopingggg.ir:19999
 http://leviko-de3729.shopingggg.ir:19999
 http://leviko-de8397.shopingggg.ir:19999
+http://leviko-fr5418.shopingggg.ir:19999
 http://leviko-fr8064.shopingggg.ir:19999
 http://leviko-sg3477.shopingggg.ir:19999
 http://lianjiasub.work
@@ -714,6 +717,7 @@ http://panel.moon2046.com
 http://panel.toolspik.com
 http://panel.versland.io
 http://paste.c-net.org
+http://pay.ethena.fi
 http://pcloud.com
 http://pecl.php.net
 http://persianboxx.com
@@ -2964,6 +2968,7 @@ https://boou.colacloud.free.hr
 https://bord.bet
 https://bordn1.xyz
 https://borretti.me
+https://bot-n2vpn.projectis.ir
 https://bot.chenoto.cn
 https://botkeep.cloud
 https://bots.farsbot.com
@@ -3003,6 +3008,7 @@ https://browser.lexmount.com
 https://browser.networkwebmail.com
 https://browserleaks.com
 https://bsc-blockbook.nownodes.io
+https://bsc.foxieshare.cc
 https://bscscan.com
 https://bst.xlkjjs.top
 https://bsub.douyincdns.top:8888
@@ -5247,6 +5253,7 @@ https://hk10m.wxgqlfx.vip
 https://hk40.240104.xyz
 https://hk59.wxgqlfx.top
 https://hkj.lanzous.com
+https://hkowkdix.shop
 https://hktixcloud.pwzvd.cn
 https://hm2019721.herokuapp.com
 https://hm2019721.ml
@@ -5929,6 +5936,7 @@ https://lancellc.gitbook.io
 https://lancloud.zichuanlan.top
 https://land.maktabkhooneh.org
 https://landing.saamim.com
+https://lanmeijsn.top
 https://lansecs.oxdtangx.top
 https://lansecs.top
 https://lantern.darkpx.workers.dev
@@ -7192,6 +7200,7 @@ https://play.games.vit-rin.com
 https://play.ht
 https://play.rust-lang.org
 https://playfast.org
+https://playported.com
 https://playwright.dev
 https://plinkc.click
 https://pll.harvard.edu
@@ -7827,6 +7836,7 @@ https://salsa.debian.org
 https://samantel.ir
 https://sammyguru.com
 https://samradapi-test.devland.is
+https://sand.ai
 https://sandogh.flowshipnet.com
 https://sandstone.com.au
 https://sandworm.pages.dev
@@ -7834,6 +7844,7 @@ https://sanfen002.xyz
 https://sanfen003.xyz
 https://sanfen005.xyz
 https://sanguayun.jiumaojiu.net
+https://sanjagh.pro
 https://sanqianlijinxiuheshan.us.kg
 https://sansuy.site
 https://santiagodevelopment.com
@@ -8691,6 +8702,7 @@ https://subapi.rss-node.com
 https://subapi.v1.mk
 https://subapi01.qytsublink.com
 https://subapi1.gardenparty.one
+https://subapp.kingmna.com:2096
 https://subb.lingche.icu
 https://subbs.susuda.sslcdnapp.net
 https://subcdn.cos.cat
@@ -8882,6 +8894,7 @@ https://t.555555666.xyz
 https://t.bxkjm.com
 https://t.chatzy.ir
 https://t.co
+https://t.imem.me
 https://t.xxl123.fun
 https://t.yourdomain.com
 https://t.zc5.rr.nu
@@ -8936,6 +8949,7 @@ https://tcptest.cn
 https://tcxf.hssl8088.icu
 https://tdmmo.xyz
 https://te.tuotuoyun.fyi
+https://teapawt.org
 https://tecentapi.yunqing.work
 https://tech.channable.com
 https://tech.huanqiu.com
@@ -9425,6 +9439,7 @@ https://vcros.net
 https://vdfbdi.dou.it.com
 https://vdmwy.itr.lol
 https://vdocs.vmr.dpdns.org
+https://vedl.lxapp3.shop
 https://veeruntech.xyz
 https://vel.gg
 https://veneno.veneno.cyou
@@ -9696,6 +9711,7 @@ https://wiki.hetzner.de
 https://wiki.hoki.work
 https://wiki.jenkins-ci.org
 https://wiki.kache.moe
+https://wiki.lineageos.org
 https://wiki.mcy.im
 https://wiki.metacubex.one
 https://wiki.openstreetmap.org
@@ -9885,6 +9901,7 @@ https://www.anthropic.com
 https://www.anthropicstudios.com
 https://www.antlink.cc
 https://www.anyanygame.com
+https://www.anyi8.com
 https://www.anything.com
 https://www.aomeitech.com
 https://www.aoxiangyun.top
@@ -9959,6 +9976,7 @@ https://www.bitget.com
 https://www.bitgetapp.com
 https://www.bitunix.com
 https://www.bizcover.com.au
+https://www.bjch123.com
 https://www.bjch999.com
 https://www.blackberry.com
 https://www.bland.ai
@@ -10024,6 +10042,7 @@ https://www.chaojijichang.com
 https://www.chenqiushi.cf
 https://www.chinacmcc.xyz
 https://www.chinadaily.com.cn
+https://www.chinarightsrecord.org
 https://www.chinastarmarket.cn
 https://www.chinatalk.media
 https://www.chiphell.com
@@ -11498,6 +11517,7 @@ https://xmm.maimaiyun.shop
 https://xmrhuman.644222.xyz:8081
 https://xmrth-subscribe.xyz
 https://xn--14ra41gd24b.xyz
+https://xn--1br08j38gwtj.com
 https://xn--2dk290r.xn--p8jhn1a2d1epgoe.com
 https://xn--2e3a.club
 https://xn--2vxn29amga.com
@@ -11833,6 +11853,7 @@ https://zangcloud.xyz
 https://zangyun.xyz
 https://zardfilm.in
 https://zarinp.al
+https://zarp.dev
 https://zarringc.porsline.ir
 https://zaya.io
 https://zcjd.top
