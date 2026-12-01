@@ -195,6 +195,7 @@ http://cdn.kcz66.com
 http://cdn.weloverkn.ru
 http://cdn19.sharfvpn.top
 http://cdnfire.xiaomispeed.com
+http://cdnpl.worldfly.io
 http://cfcloud.cyou
 http://cfhycoprmrr.shop
 http://cfvvv-ev1.pages.dev
@@ -1900,11 +1901,15 @@ https://aL2fvKp4.doggygosubs.com:8443
 https://aa.dabai.in
 https://aa.mibei77.com
 https://aa.xn--pzypc.store
+https://aaa.1127-00.ccwu.cc
 https://aaa.flylink.cyou
 https://aaa.ssy74.xyz
 https://aaa.us123.icu
 https://aaa.yunduanjc.top
 https://aaaa.gay
+https://aaaaa.1127-00.ccwu.cc
+https://aaaaaa.1127-00.ccwu.cc
+https://aaaaaaa.1127-00.ccwu.cc
 https://aac.wzai.top
 https://aaxc.club
 https://ab.551221.xyz
@@ -2310,6 +2315,7 @@ https://api.openai.com
 https://api.openproxy.space
 https://api.otcopusvpn.cc:18008
 https://api.oxygenproxy.top
+https://api.packet.ai
 https://api.pandanetwork.dpdns.org
 https://api.pay.pm
 https://api.pithecia.com
@@ -2499,6 +2505,7 @@ https://app.zoogvpn.com
 https://app05.oneclickhost.eu
 https://appbhteffsi3308.h5.xiaoeknow.com
 https://appdir.buzz
+https://appgallery.huawei.com
 https://applink.feishu.cn
 https://apps.airfree.cloud
 https://apps.irancdn.org
@@ -3702,6 +3709,7 @@ https://dash.hctxse.cc
 https://dash.hot123.me
 https://dash.knjc.cfd
 https://dash.netflixs.net
+https://dash.packet.ai
 https://dash.pqjc.site
 https://dash.sinqin.net
 https://dash.sjakd.store
@@ -6517,6 +6525,7 @@ https://mqk4azjxg8skg6gfelpb.stcserver-cloud.com
 https://mractive.pouyan.it
 https://mremoteng.readthedocs.io
 https://mro5n.no-mad-world.club
+https://mroffice.ai
 https://mrpm.cc
 https://mrpooya.top
 https://mrxn.net
@@ -6890,6 +6899,7 @@ https://odvr.nic.cz
 https://odysee.com
 https://odysseycdn.cyou
 https://oelinks.co
+https://ofac.treasury.gov
 https://offer.tidal.com
 https://official.b-cdn.net
 https://ogy.de
@@ -7028,6 +7038,7 @@ https://oxdtang.top
 https://oxdtangx.top
 https://p0.mahilobia.org
 https://p105039.lvcha.me
+https://p1tiaozhuan.top
 https://p30download.ir
 https://p3x9v.no-mad-sub.one
 https://p7e-1u0gwjxi9zh-0.pages.dev
@@ -7075,6 +7086,7 @@ https://panel.xingvoy.com
 https://panel.xuebifast.com
 https://panel.ykkk.best
 https://panel3.touhou.tel
+https://panelsaz.mamadhp.ir:443
 https://panstar.ai
 https://paolu.pics
 https://paper.dropbox.com
@@ -8989,6 +9001,7 @@ https://telemetry.polkadot.io
 https://temp-mail.io
 https://temp-mail.org
 https://temp.tf
+https://tempmail.plus
 https://tempmail100.com
 https://tempr.email
 https://tenapi.cn
@@ -9635,6 +9648,7 @@ https://wd.vpnyun.link
 https://wde.333756.xyz
 https://wde.ae1autumn.cc.cd
 https://wdf.suf.ccwu.cc
+https://wdice-ref.online
 https://wds.ecsxs.com
 https://wdsl88cc-sl.shenlong.wiki
 https://weavr.ai
@@ -10686,6 +10700,7 @@ https://www.mowglii.com
 https://www.mozilla.org
 https://www.mplus.org.hk
 https://www.mpyit.com
+https://www.mrouter
 https://www.msit.go.kr
 https://www.msra.cn
 https://www.mtfol.com
@@ -11144,6 +11159,7 @@ https://www.trvw91.vip:8443
 https://www.tunnelbear.com
 https://www.tutorialspoint.com
 https://www.tv-tokyo.co.jp
+https://www.tvbox.org
 https://www.tvlnn.com
 https://www.tweedewereldoorlog.nl
 https://www.twitch.tv
@@ -11227,6 +11243,7 @@ https://www.watermarkremover.io
 https://www.wdssmq.com
 https://www.weave.works
 https://www.weibo.com
+https://www.wes.org
 https://www.westerndigital.com
 https://www.westernunion.com
 https://www.wexgc.com
@@ -11408,6 +11425,7 @@ https://wwww.luoyun7.com
 https://wwwww.12.kg
 https://wwwww.luoyun7.com
 https://wwwwww.luoyun7.com
+https://wwwwwwww.1127-05.ccwu.cc
 https://wwwx.qyshare.com
 https://wwx.lanzout.com
 https://wwxox.lanzouu.com
@@ -11440,6 +11458,7 @@ https://x.fengwo.online
 https://x.juzi.lat
 https://x.keya.pw
 https://x.nsa.cc
+https://x.r555.qzz.io
 https://x.v50.lat
 https://x.xfuti.buzz
 https://x10hosting.com
@@ -11700,6 +11719,7 @@ https://xyz.gosurfing.net
 https://xz.54264944.xyz
 https://xzjb8.no-mad-world.club
 https://y.1106-8.kdns.fr
+https://y.355555555.xyz
 https://y.j-0.de5.net
 https://y.kukeyun.cc
 https://y.yfkpay.com
