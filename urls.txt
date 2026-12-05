@@ -2950,6 +2950,7 @@ https://blogs.opera.com
 https://blogs.windows.com
 https://blowfish.page
 https://blubank.com
+https://blubank.sb24.ir
 https://blue.4bwbh6tqi3.workers.dev
 https://blueAir.colacloud.free.hr
 https://bluefox.email
@@ -6242,6 +6243,7 @@ https://m.leiphone.com
 https://m.lightningvpns.com
 https://m.lionhd.com
 https://m.me
+https://m.mingfeng-mall.xyz
 https://m.mpaypass.com.cn
 https://m.mydrivers.com
 https://m.nbd.com.cn
@@ -7130,6 +7132,7 @@ https://paste.wmlabs.net
 https://paste.xz88.ml
 https://pastebin.com
 https://pastebin.pl
+https://pastee.dev
 https://pastehub.ir
 https://pastes.io
 https://pasteview.com
@@ -8139,6 +8142,7 @@ https://solfi.pro
 https://solmira.sogoyunt.cc
 https://solon.noear.org
 https://somethingbig.ai
+https://sonarcloud.io
 https://song.al
 https://song.link
 https://songlh.top
@@ -9689,6 +9693,7 @@ https://web.resource.org
 https://web.snappfood.com.tr:2096
 https://web.staryun.xyz
 https://web.tline.website
+https://web.videobazi.com
 https://web.xn--gwt061a.top
 https://web02.fbcn.pro
 https://web1.dogssr.sbs
@@ -11697,6 +11702,7 @@ https://xqsub.e54.site
 https://xquig3.youxuan.wiki
 https://xraynet.life
 https://xrcml.xuanqj.qzz.io
+https://xrpl.org
 https://xs.mashiroshina.top
 https://xsbb25420.xskj999.ggff.net
 https://xsg2025.xsgsvip.dpdns.org
