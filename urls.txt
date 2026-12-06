@@ -1059,6 +1059,7 @@ http://www.chenshake.com
 http://www.chinadaily.com.cn
 http://www.chinaz.com
 http://www.clocklink.com
+http://www.cloudflare.com
 http://www.cnblogs.com
 http://www.coolapk.com
 http://www.crosswall.org
@@ -4671,6 +4672,7 @@ https://felo.me
 https://fenghen.me
 https://fengqunvpnvip.jmvks.cn
 https://fengxu.ink
+https://fengyueai.pics
 https://fengzg.net
 https://ferchetoilet.ir
 https://ferrous-systems.com
@@ -5103,6 +5105,7 @@ https://gs.statcounter.com
 https://gscloud.bond
 https://gsea.buzz
 https://gsjc.sbs
+https://gsmvpfreebot.de
 https://gsou.link
 https://gsoustar.cloud
 https://gstatic.com
@@ -6340,6 +6343,7 @@ https://mastodon.feedly.com
 https://mastodon.goldenhillsoftware.com
 https://mastodon.social
 https://masuit.com
+https://matcha.fo
 https://matcha.ltd
 https://matcha.su
 https://math.mit.edu
@@ -6660,6 +6664,7 @@ https://n3.leensasub.net
 https://n3.leensasub.us
 https://n4no.com
 https://n67.688997.xyz
+https://n7vx.cc
 https://na.panasonic.com
 https://nabegheha.com
 https://naccl.top
@@ -10413,6 +10418,7 @@ https://www.happymao.cat
 https://www.haproxy.com
 https://www.haproxy.org
 https://www.haraldjoergens.com
+https://www.hawuailili.net
 https://www.hbomax.com
 https://www.hcaptcha.com
 https://www.heavens-above.com
