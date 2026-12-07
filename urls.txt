@@ -543,6 +543,7 @@ http://julio.meroh.net
 http://kala.fortresshost.ir
 http://kalbod-team.ir
 http://kalcaddle.com
+http://kamatera2.monobit.ir:4470
 http://karmadecay.com
 http://kasku.ai
 http://kazimmt.ami.bd
@@ -621,6 +622,7 @@ http://media.onecloudtraining.com
 http://mengbaoyingshi.cn
 http://mesos.apache.org
 http://mf.kejifan88.top
+http://mh3.monobit.ir:4490
 http://mhgi.v2try.sbs:10351
 http://micheer.net
 http://mine.subcsyun.online
@@ -716,6 +718,7 @@ http://packetstormsecurity.com
 http://panda.xn--i8sx78aisa52z.com
 http://panda.xn--lbrx91akmhm30c.com
 http://pandownload.net
+http://panel.ccb.bbroot.com
 http://panel.moon2046.com
 http://panel.toolspik.com
 http://panel.versland.io
@@ -1786,6 +1789,7 @@ https://97893-2-34-333-9-ioikkd.xswl-fff.com
 https://9877.kstore.space
 https://98a6251b6cd7471da86cca993b6dbe6f.36d.biz
 https://98d8c292.ghelper.me
+https://996.fugui.lol
 https://999.youtu0.com
 https://9994a273.ghelper.me
 https://999y.euquw.cn
@@ -1920,6 +1924,7 @@ https://ab.551221.xyz
 https://ab.chatgpt.com
 https://ab.dabai.in
 https://abadis.ir
+https://aban.ai
 https://abc.52pokemon.cc
 https://abc.com
 https://abc.gosurfing.net
@@ -2131,6 +2136,7 @@ https://ana.ir
 https://analyze.intezer.com
 https://ancreative.ca
 https://andaofu.xyz
+https://andonlabs.com
 https://andreafortuna.org
 https://andrewzuo.com
 https://android.codeideally.com
@@ -2795,6 +2801,7 @@ https://beta.dev01.devland.is
 https://betamagic.nl
 https://betgoal.online
 https://bf4ede2b.cf-workers-sub-69z.pages.dev
+https://bf78317d4e97df94.cdn.jiashule.com
 https://bfl.ai
 https://bglcorp.com
 https://bglyquhwuqaz.us-west-1.clawcloudrun.com
@@ -2821,6 +2828,7 @@ https://bigproxies.herokuapp.com
 https://bigtechnology.com
 https://bihai.cf
 https://bil8.wjz2cdz3wr.workers.dev
+https://bilibili.com
 https://billing.dedirock.com
 https://billing.highendnetwork.com
 https://billing.stripe.com
@@ -3481,6 +3489,7 @@ https://cn.ptss.me
 https://cn.quarkus.io
 https://cn.raksmart.com
 https://cn.serverless.com
+https://cn.svpn.win
 https://cn.wsj.com
 https://cn.xn--iiq540h.com
 https://cn.yna.co.kr
@@ -6355,6 +6364,7 @@ https://matrixap.com
 https://matterport.com
 https://matthias-endler.de
 https://mattw.io
+https://mauerfall.uk
 https://max.rethinkdns.com
 https://max.ru
 https://maxhjd.jjzcloud.top
@@ -6778,6 +6788,7 @@ https://news.ycombinator.com
 https://newsdig.tbs.co.jp
 https://newshacker.me
 https://newsify.co
+https://newsletter.maartengrootendorst.com
 https://newsletter.semianalysis.com
 https://newsnow.busiyi.world
 https://newsroom.amd.com
@@ -6926,6 +6937,7 @@ https://oelinks.co
 https://ofac.treasury.gov
 https://offer.tidal.com
 https://official.b-cdn.net
+https://offlaneai.com
 https://ogy.de
 https://ohayoo-pm.hf.space
 https://oics.net
@@ -9116,6 +9128,7 @@ https://tiamocloud.top
 https://tiamocloud.us.kg
 https://tianji.dev
 https://tianmaojichang.us.kg
+https://tiantidy.xyz
 https://tidbcloud.com
 https://tika.apache.org
 https://tikdownloader.io
