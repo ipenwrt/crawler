@@ -301,6 +301,7 @@ http://diycraftsguide.com
 http://django-app.local
 http://dkd-api.dysdk.com
 http://dl.hajvpn.online
+http://dl1.fengyejichang.com
 http://dl19.tdmmov.xyz
 http://dlas1.tdmmov.xyz
 http://dlas3.tdmmov.xyz
@@ -357,6 +358,7 @@ http://en.wikibooks.org
 http://ent.people.com.cn
 http://epg.51zmt.top:8000
 http://epg.aptvapp.com
+http://eslfast.com
 http://etienne.design
 http://event.weibo.com
 http://evjd8xfji5of.cdn000.com:31404
@@ -396,6 +398,8 @@ http://fs123121.cdn.22.jiacdnd123456789.com
 http://fun-ostrich.treefrog761.one
 http://g3.03184.com:8091
 http://g3i.buzz
+http://game.worldoftanks.com
+http://game.worldoftanks.eu
 http://gank.io
 http://gapgpt.app
 http://gb-ss-MiTiVPN--MiTiVPN--MiTiVPN---MiTiVPN--MiTiVPN--MiTiVPN.mitiVpN.lIfeStyLe
@@ -415,6 +419,8 @@ http://git.yulei.icu
 http://go.nobitex.ir
 http://goblin.tools
 http://goftino.com
+http://gofund.me
+http://gofuture.games
 http://gold.xitu.io
 http://gpt4o.so
 http://graphml.graphdrawing.org
@@ -594,11 +600,13 @@ http://leviko-sg3477.shopingggg.ir:19999
 http://lianjiasub.work
 http://liberize.me
 http://lichuanyang.top
+http://liggo.love
 http://link.busuu.com
 http://link.linkdns.xyz:9092
 http://linux.do
 http://list.ciron.net
 http://llvm.org
+http://lockheart.info
 http://lokistack-dev-gateway-http.openshift-logging.svc:8080
 http://loo2k.com
 http://loongqing.me
@@ -627,6 +635,7 @@ http://man7.org
 http://mao.kipfel.kdns.fr
 http://maprdocs.mapr.com
 http://media.onecloudtraining.com
+http://melious.ai
 http://mengbaoyingshi.cn
 http://mesos.apache.org
 http://mf.kejifan88.top
@@ -783,6 +792,7 @@ http://reg.samasoo.ir
 http://remna.st
 http://rentry.co
 http://repo.or.cz
+http://repost.uz
 http://responsivedesignweekly.com
 http://rickyhan.com
 http://rihou.cc:88
@@ -793,6 +803,7 @@ http://router.asus.com
 http://rpshcticke.shop
 http://rs.tdwg.org
 http://rss.probe.earth:8280
+http://rss.worldoftanks.asia
 http://rss.worldoftanks.eu
 http://rssrad.io
 http://ru.moktana.app:51523
@@ -1032,6 +1043,7 @@ http://wiki.cifaz.com
 http://wiki.openstreetmap.org
 http://windirstat.net
 http://windscribe.com
+http://worldoftanks.eu
 http://wow.mio.gay
 http://wpaudioplayer.com
 http://wqfuinwqffq.dfcloud.xyz:30818
@@ -1108,6 +1120,7 @@ http://www.gdbtutorial.com
 http://www.geekpark.net
 http://www.getcloudify.org
 http://www.gexf.net
+http://www.gr-cdn.com
 http://www.gstatic.com
 http://www.guokr.com
 http://www.hacke2.cn
@@ -1218,6 +1231,8 @@ http://www.webwag.com
 http://www.weibo.com
 http://www.wezm.net
 http://www.wikiwand.com
+http://www.worldoftanks.asia
+http://www.worldoftanks.eu
 http://www.woshipm.com
 http://www.wujieliulan.com
 http://www.wvabaw.co
@@ -2410,6 +2425,7 @@ https://api.xmancdn.com
 https://api.xmancdn.net
 https://api.xn--14ra41gd24b.xyz
 https://api.xn--94q57lcvpw50b.com
+https://api.xn--9kqv4zdq7a.com
 https://api.xn--bnq37rc0nw50b.com
 https://api.xn--y20az5i.xyz
 https://api.xn--yfr72t8r4bvhd.xyz
@@ -3010,6 +3026,7 @@ https://bordn1.xyz
 https://borretti.me
 https://bot-n2vpn.projectis.ir
 https://bot.chenoto.cn
+https://bot.kahrobas.shop
 https://botkeep.cloud
 https://bots.farsbot.com
 https://bozhi.591haoka.com
@@ -4089,6 +4106,7 @@ https://docs.apifox.com
 https://docs.aptvapp.com
 https://docs.astral.sh
 https://docs.aws.amazon.com
+https://docs.bigmodel.cn
 https://docs.bitnami.com
 https://docs.blinko.space
 https://docs.bnbchain.org
@@ -5084,6 +5102,7 @@ https://godofprompt.ai
 https://gods.coding.net
 https://godscypher.com
 https://goftino.com
+https://gofund.me
 https://gogs.io
 https://goii.cc
 https://gokrazy.org
@@ -5663,6 +5682,7 @@ https://iy141tu-kvs9ovmer97fkkjfidqz581z.pages.dev
 https://iz.ru
 https://j.seaspirit.dpdns.org
 https://j.sub12345.org
+https://j.xxd-9.ccwu.cc
 https://j105039.lvcha.me
 https://j20-cloud.com
 https://j2s.buzz
@@ -5808,6 +5828,7 @@ https://jxpodzmq93s8etq0.wmcssw.org
 https://jyf.icu
 https://jysperm.me
 https://k.hy2yyds.top
+https://k.usa2028.indevs.in
 https://k1.3hi.ccwu.cc
 https://k2.3hi.ccwu.cc
 https://k3.3hi.ccwu.cc
@@ -6831,6 +6852,7 @@ https://newsubscribe.hlasw.com
 https://nexdora.sogoyunt.cc
 https://nexmoe.com
 https://next.r-yu.me
+https://nextbox.efah.dev
 https://nextjs.org
 https://nextmovieapp.xyz
 https://nexuscloud.ch
@@ -8990,6 +9012,7 @@ https://t.555555666.xyz
 https://t.bxkjm.com
 https://t.chatzy.ir
 https://t.co
+https://t.dd-00.ccwu.cc
 https://t.imem.me
 https://t.xxl123.fun
 https://t.yourdomain.com
@@ -9465,6 +9488,7 @@ https://uuidleishen.xn--cjz291d.co
 https://uupload.ir
 https://uuu.glass
 https://uwu.femboy67.dpdns.org
+https://uy.0rrr0.kdns.fr
 https://uy6.ur0njuu6gs.workers.dev
 https://uzh.xop.buzz
 https://v.douyin.com
@@ -11558,6 +11582,7 @@ https://x.r555.qzz.io
 https://x.v50.lat
 https://x.www890604.dpdns.org
 https://x.xfuti.buzz
+https://x.y777.qzz.io
 https://x10hosting.com
 https://x2.xueshan.shop
 https://x2.ziyouniao.site
