@@ -596,6 +596,8 @@ http://leviko-de3729.shopingggg.ir:19999
 http://leviko-de8397.shopingggg.ir:19999
 http://leviko-fr5418.shopingggg.ir:19999
 http://leviko-fr8064.shopingggg.ir:19999
+http://leviko-it0888.shopingggg.ir:19999
+http://leviko-sg1123.shopingggg.ir:19999
 http://leviko-sg3477.shopingggg.ir:19999
 http://lianjiasub.work
 http://liberize.me
@@ -605,6 +607,7 @@ http://link.busuu.com
 http://link.linkdns.xyz:9092
 http://linux.do
 http://list.ciron.net
+http://lists.damnsanket.link:48048
 http://llvm.org
 http://lockheart.info
 http://lokistack-dev-gateway-http.openshift-logging.svc:8080
@@ -1149,6 +1152,7 @@ http://www.jotwewe.de
 http://www.kiwi2.zxzn.xyz
 http://www.kkidc.com
 http://www.kodiplayer.cn
+http://www.lafca.net
 http://www.leagueofheroes.ml
 http://www.liaolz.com
 http://www.linkops.cn
@@ -1232,6 +1236,7 @@ http://www.weibo.com
 http://www.wezm.net
 http://www.wikiwand.com
 http://www.worldoftanks.asia
+http://www.worldoftanks.com
 http://www.worldoftanks.eu
 http://www.woshipm.com
 http://www.wujieliulan.com
@@ -2214,6 +2219,7 @@ https://api-comq7a.studyservice.top
 https://api-docs.aevo.xyz
 https://api-docs.deepseek.com
 https://api-docs.honeycomb.io
+https://api-e1.subsyncsoft.com
 https://api-goodtek.loliloli.live
 https://api-huacloud.dev
 https://api-huacloud.net
@@ -2358,6 +2364,7 @@ https://api.otcopusvpn.cc:18008
 https://api.oxygenproxy.top
 https://api.packet.ai
 https://api.pandanetwork.dpdns.org
+https://api.pastes.dev
 https://api.pay.pm
 https://api.pithecia.com
 https://api.pokemontcg.io
@@ -2531,6 +2538,7 @@ https://app.ppssqq.com
 https://app.rebrandly.com
 https://app.rookiebase.cn
 https://app.shokichan.com
+https://app.sskw.me
 https://app.ston.fi
 https://app.sublink.works
 https://app.tethera.org
@@ -3029,6 +3037,7 @@ https://bot.chenoto.cn
 https://bot.kahrobas.shop
 https://botkeep.cloud
 https://bots.farsbot.com
+https://bowel.dev
 https://bozhi.591haoka.com
 https://bp.sub.cmliussss.net
 https://bp123.xyz
@@ -5113,6 +5122,7 @@ https://golangweekly.com
 https://gold.3ssem.com
 https://golden57.qjty.buzz
 https://goldenegg.snappfood.ir
+https://goldenglobes.com
 https://gongyiyun.cf
 https://goo.gl
 https://goo.gs
@@ -5437,6 +5447,7 @@ https://hyperbo.la
 https://hypit.ai
 https://hyui.apocalypse.cc.cd
 https://hyvps.hytron.io
+https://hywcloud.best
 https://hz.dport.top
 https://hzyy.lanzoux.com
 https://i.1026-02.kdns.fr
@@ -5479,6 +5490,7 @@ https://id233.com
 https://idc.com
 https://idealclover.top
 https://identity-server.dev01.devland.is
+https://ideogram.ai
 https://idev.dev
 https://idshare001.me
 https://ieeexplore.ieee.org
@@ -5680,6 +5692,7 @@ https://iw233.cn
 https://iwefhljnsdmc.naiyun.uk
 https://iy141tu-kvs9ovmer97fkkjfidqz581z.pages.dev
 https://iz.ru
+https://j.huangshang.hidns.co
 https://j.seaspirit.dpdns.org
 https://j.sub12345.org
 https://j.xxd-9.ccwu.cc
@@ -6468,6 +6481,7 @@ https://mgnb.vip
 https://mgsmunlock.com
 https://mh6z1.no-mad-sub.one
 https://mhxwfgsl.qjty1.buzz
+https://mi-ha.cc
 https://mi9.com
 https://miachatchannel.pages.dev
 https://mianfei-73q.pages.dev
@@ -6754,6 +6768,7 @@ https://nannou.cc
 https://nano.nachoneko.cn
 https://nanobrew.trilok.ai
 https://nat.freecloud.ltd
+https://nationalboardofreview.org
 https://naturalhistory.si.edu
 https://nautil.us
 https://navatel.app
@@ -7026,6 +7041,7 @@ https://online.jobtool.cn
 https://onlines7.top
 https://onlinesim.io
 https://onlysub.mjurl.com
+https://ooo.huangshang.hidns.co
 https://ooooooo.vvvv.ee
 https://ooxx.be
 https://oozz.tk
@@ -7061,6 +7077,7 @@ https://openit.ml
 https://openjdk.org
 https://openmaps.fr
 https://openmdw.ai
+https://openminds.one
 https://openpath.quest
 https://openproxylist.com
 https://openresty.org
@@ -7139,6 +7156,7 @@ https://pai.yt
 https://pake.run
 https://pan.b23.buzz
 https://pan.huang1111.cn
+https://pan.linkesubs.com
 https://pan.liutaishuai.cn
 https://pan.meitudou.cn
 https://pan.qiwenshare.com
@@ -8590,6 +8608,7 @@ https://sub.pumcloud.net
 https://sub.pusytroller.cf
 https://sub.pusytroller.gq
 https://sub.qaq.wtf
+https://sub.qazrel.ir:8000
 https://sub.qiduo.eu.org
 https://sub.qingfengyun.icu
 https://sub.qiujiasu1.com
@@ -9228,6 +9247,7 @@ https://tk-03-cn-hk-cdn.dy-dlam-2.xyz
 https://tk.z07.isgre.at
 https://tkbaohe.com
 https://tkmfa0izv5ge.top
+https://tkorr.uk
 https://tlanyan.me
 https://tlsh2ss.mynode.work.gd
 https://tly.sh
@@ -9818,6 +9838,7 @@ https://wentommy.wordpress.com
 https://weoknow.com
 https://wespanl.com
 https://wetcm.org.cn
+https://weverse.io
 https://wf.nekros.us
 https://wfi.sahnama.com
 https://wg.moa.gay
@@ -10237,6 +10258,7 @@ https://www.crazymailing.com
 https://www.crew.icu
 https://www.cringely.com
 https://www.crissyfield.de
+https://www.criticschoice.com
 https://www.cromite.org
 https://www.cross666.top:9423
 https://www.crosswall.org
@@ -10377,6 +10399,7 @@ https://www.fastbull.com
 https://www.fastea.top
 https://www.fastly.com
 https://www.fbi.gov
+https://www.fcc.gov
 https://www.fdzdk.xyz
 https://www.federalregister.gov
 https://www.feedspot.com
@@ -10659,6 +10682,7 @@ https://www.kindle8.cc
 https://www.kitslabs.com
 https://www.kjdsyun.com
 https://www.kkidc.com
+https://www.kodak.com
 https://www.koogua.com
 https://www.kostyas.blog
 https://www.krakend.io
@@ -10827,6 +10851,7 @@ https://www.museivaticani.va
 https://www.mxnzp.com
 https://www.mxssr1.top
 https://www.mxssr3.top
+https://www.mycaijing.com
 https://www.myfonts.com
 https://www.mysubmail.com
 https://www.mysubsoft.com
@@ -11649,6 +11674,7 @@ https://xiaokun.zmxoo.xyz
 https://xiaomifengjc.top
 https://xiaonuo.vip
 https://xiaophy.com
+https://xiaosen.de5.net
 https://xilucloud.top
 https://xingcloud.659747.xyz
 https://xingcloud.pwzvd.cn
