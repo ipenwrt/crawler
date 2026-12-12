@@ -105,6 +105,7 @@ http://api.tangdouz.com
 http://api.wtcloud.xyz
 http://api.xn--14ra41gd24b.xyz
 http://api.yanxi520.cn
+http://api0.moe233.app
 http://apijson.cn
 http://apinex.bond
 http://app.exxanz.com
@@ -261,6 +262,7 @@ http://d222.d222.xyz
 http://dad.xiaobaivpn.cyou
 http://dannpu.com
 http://daramet.com
+http://darkforest.cloud
 http://dash.chiex.ir:1349
 http://dash.cloudflare.com
 http://dashabi.ping-zi-yun.icu
@@ -965,6 +967,7 @@ http://tr1.iranman.shop:2096
 http://trac.parrot.org
 http://trojan.burgerip.co.uk
 http://troubles.md
+http://trtn.fusetea.ir:4050
 http://try.powerjob.tech
 http://tuboshu.xyz
 http://tuns.rupfem.ir:8080
@@ -2498,6 +2501,7 @@ https://app.alice.ws
 https://app.bybit.com
 https://app.cal.com
 https://app.chartdb.io
+https://app.clashtg.cv
 https://app.cloudcone.com
 https://app.cloudcone.com.cn
 https://app.cloudlion.me
@@ -2674,6 +2678,7 @@ https://awsl.business
 https://awsub.xn--bwwx30f.top
 https://awtmt.com
 https://awz.laogou.cx
+https://axios.com
 https://ayende.com
 https://ayucloud.services
 https://az.757866.xyz
@@ -3170,6 +3175,7 @@ https://cac.adfgawidhioawjd.site
 https://cadsr.cancer.gov
 https://cafbit.com
 https://cafe.postchinews.ir
+https://cafeamuzesh.com
 https://cafebazaar.ir
 https://cahlik.net
 https://cainiao164.top
@@ -5312,6 +5318,7 @@ https://hi.10010.dev
 https://hi94740.gitee.io
 https://hiddify.com
 https://hiddify0422.pages.dev
+https://hide.mn
 https://hidemy.name
 https://higgsfield.ai
 https://hikaripe-sc.hikaricalyx.com
@@ -5356,6 +5363,7 @@ https://hologate4.com
 https://hologate9.com
 https://home.eset.com
 https://home.m.jd.com
+https://home.taiji.lol
 https://home.treasury.gov
 https://home.wwkejishe.top
 https://home.xiaoniu8123.com
@@ -5649,6 +5657,7 @@ https://ir.amd.com
 https://ir.bbb-subbb.ir
 https://ir.jd.com
 https://ir.logitech.com
+https://ir.minimax.cn
 https://ir.roblox.com
 https://ir.voanews.com
 https://irananker.com
@@ -6446,6 +6455,7 @@ https://mcs-mimp-web.sf-express.com
 https://mcwy.xyz
 https://mdmmra.subxly.cfd:8443
 https://me.csdn.net
+https://me.solare.cc
 https://meal.leftright.buzz
 https://medallia.com
 https://media.ccc.de
@@ -6915,6 +6925,7 @@ https://node.lovehk.xyz
 https://node.miapi.cc
 https://node.nodefree.me
 https://node.oneclash.cc
+https://node.piaomiaoxu.xyz
 https://node.potatsolite.net
 https://node.reami.us
 https://node.v2rayu.cc
@@ -6980,6 +6991,8 @@ https://nylohb.yau96.com
 https://nymvpn.com
 https://nypost.com
 https://nyxt-browser.com
+https://o.00000069.kdns.fr
+https://o.00oooo.kdns.fr
 https://o.20260926-0.kdns.fr
 https://o.ofdma.de
 https://o7pl1.no-mad-world.club
@@ -9630,6 +9643,7 @@ https://vip.likevpn.top
 https://vip.putata.dpdns.org
 https://vip.putata.eu.org
 https://vip.sgjc.top
+https://vip.shahophoto.cv
 https://vip.taoqitu.pro
 https://vip.viefast.vn
 https://vip.wangdu.site
@@ -9874,6 +9888,7 @@ https://wiki.polkadot.network
 https://wiki.qemu.org
 https://wiki.repcz.link
 https://wiki.strongswan.org
+https://wiki.tcl-lang.org
 https://wiki.ubuntu.com
 https://wiki.videolan.org
 https://win2.h5e8s7tcqe.workers.dev
@@ -11868,6 +11883,7 @@ https://xysxwk250428.3344550.xyz
 https://xyz.gosurfing.net
 https://xz.54264944.xyz
 https://xzjb8.no-mad-world.club
+https://y.000000000097x.kdns.fr
 https://y.1106-8.kdns.fr
 https://y.111155555.xyz
 https://y.355555555.xyz
