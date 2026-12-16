@@ -12,6 +12,7 @@ http://202503281226111.chibaba.ggff.net
 http://202504081152261.chibaba.ggff.net
 http://202509011229371.chibaba.ggff.net
 http://2026.hhhhh.eu.org
+http://250812.xyz
 http://258936.xyz
 http://2983839.xyz
 http://2ec535a5c35aa5a4b44249428dbb3d01.52pokemon.top
@@ -118,6 +119,7 @@ http://appium.io
 http://apt.thebigboss.org
 http://archive.ubuntu.com
 http://arrow.apache.org
+http://arxiv.org
 http://asb.dmhpro.top:2096
 http://asb.op-house.top:2096
 http://assets.gateway-stream.com
@@ -565,6 +567,7 @@ http://kasku.ai
 http://kazimmt.ami.bd
 http://kh45.co
 http://khabaronline.ir
+http://kinolampa.me
 http://kitty.sb
 http://kittyai.tech
 http://kiwi2.cgweb.top
@@ -1995,6 +1998,7 @@ https://access.redhat.com
 https://acck.364685.xyz:2098
 https://account.arkain.io
 https://account.bilibili.com
+https://account.popvpn.app
 https://accounts.adblockplus.org
 https://accounts.binance.com
 https://accounts.firefox.com
@@ -2011,6 +2015,7 @@ https://acx3s.gardenparty.one
 https://ad1b0156.ghelper.me
 https://ad62e717.ghelper.me
 https://adblock.doh.mullvad.net
+https://adblock.mydns.network
 https://adblockultimate.net
 https://adclick.one
 https://add.king361.cf
@@ -2666,6 +2671,7 @@ https://autoglm-acceleration-api.zhipuai.cn
 https://autoglm.zhipuai.cn
 https://autowzry.pages.dev
 https://auv.vavava.kdns.fr
+https://avabarid.com
 https://avf.a123.la
 https://avgt.ink
 https://aw.abc8848.com
@@ -4065,11 +4071,13 @@ https://dls4.iran-gamecenter-host.com
 https://dna.hamilton.ie
 https://dnf-plugins-core.readthedocs.io
 https://dns-adguard.heinu.cf
+https://dns-family.adguard.com
 https://dns-nyc.aaflalo.me
 https://dns-unfiltered.adguard.com
 https://dns.1111988.xyz
 https://dns.403.online
 https://dns.aa.net.uk
+https://dns.aaflalo.me
 https://dns.adguard-dns.com
 https://dns.adguard.com
 https://dns.alidns.com
@@ -4078,7 +4086,10 @@ https://dns.anon.no
 https://dns.cfiec.net
 https://dns.cloudflare-gateway.com
 https://dns.cloudflare.com
+https://dns.containerpi.com
+https://dns.dns-over-https.com
 https://dns.dnshome.de
+https://dns.dnsoverhttps.net
 https://dns.dnswarden.com
 https://dns.dynx.pro
 https://dns.gi.co.id
@@ -4110,6 +4121,7 @@ https://dns11.quad9.net
 https://dns12.quad9.net
 https://dns12.quad9.net:5053
 https://dns64.cloudflare-dns.com
+https://dns9.quad9.net
 https://dnsdy.zangyun.xyz
 https://dnsforge.de
 https://do-know.com
@@ -4237,7 +4249,10 @@ https://documentation.wazuh.com
 https://docusaurus.io
 https://dogpan.com
 https://doh--oneplus.doh.pub
+https://doh-2.seby.io
+https://doh-ch.blahdns.com
 https://doh-de.blahdns.com
+https://doh-jp.blahdns.com
 https://doh-own-recursion.nicolas-dorriere.fr
 https://doh-random-upstream.nicolas-dorriere.fr
 https://doh.18bit.cn
@@ -4246,20 +4261,28 @@ https://doh.42l.fr
 https://doh.443888.xyz
 https://doh.alidns.com
 https://doh.apad.pro
+https://doh.appliedprivacy.net
+https://doh.armadillodns.net
 https://doh.asia.dnswarden.com
+https://doh.captnemo.in
 https://doh.cleanbrowsing.org
 https://doh.crypto.sx
 https://doh.dns.sb
 https://doh.dnspod.com
 https://doh.dnswarden.com
+https://doh.li
 https://doh.libredns.gr
 https://doh.mullvad.net
+https://doh.netweaver.uk
 https://doh.onedns.net
 https://doh.opendns.com
 https://doh.pub
 https://doh.pub:443
 https://doh.qis.io
 https://doh.seby.io:8443
+https://doh.securedns.eu
+https://doh.tiar.app
+https://doh.tiarap.org
 https://doh3.dns.nextdns.io
 https://doi.org
 https://dokng.com
@@ -5503,6 +5526,7 @@ https://iask.ai
 https://ibale.org
 https://ibb.co
 https://ibksturm.synology.me
+https://ibuki.cgnat.net
 https://ici.radio-canada.ca
 https://iconsiam.terminal69.win
 https://ictna.ir
@@ -5750,6 +5774,7 @@ https://jc.fanqiangdang.com
 https://jc.huasuan666.top
 https://jc.sux.lol
 https://jc.wuxianjc.top
+https://jcdns.fun
 https://jd.233235.xyz
 https://jd.786777.xyz
 https://jdc.jd.com
@@ -6566,6 +6591,7 @@ https://mirror.ghproxy.com
 https://mirrors.huaweicloud.com
 https://misakafree.ml
 https://misskey-hub.net
+https://misterdownloadmanager.com
 https://mistral.ai
 https://misty-limit-ed241123.jamph137.workers.dev
 https://misub-eld.pages.dev
@@ -6985,6 +7011,7 @@ https://notion.com
 https://notion.so
 https://notls.11111111.eu.org
 https://notls.lukongtou.eu.org
+https://notorvpn.notorgamess.workers.dev
 https://novaproxy.online
 https://novc.f6net.net
 https://now-pages-sub-em4.pages.dev
@@ -9931,6 +9958,7 @@ https://wiki.videolan.org
 https://win2.h5e8s7tcqe.workers.dev
 https://win263.top
 https://windard.com
+https://windhawk.net
 https://windirstat.net
 https://windowsv1.com
 https://windscribe.com
@@ -10648,6 +10676,7 @@ https://www.inkandswitch.com
 https://www.inoreader.com
 https://www.insidehighered.com
 https://www.inspektor-gadget.io
+https://www.insta360.com
 https://www.instagram.com
 https://www.instamod.app
 https://www.insuredbyus.com
