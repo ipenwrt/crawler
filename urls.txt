@@ -751,6 +751,7 @@ http://panel.toolspik.com
 http://panel.versland.io
 http://paste.c-net.org
 http://pay.ethena.fi
+http://pay.symlexvpn.com
 http://pcloud.com
 http://pecl.php.net
 http://persianboxx.com
@@ -3879,6 +3880,7 @@ https://deamnetd.3seed.ru:8888
 https://deb.nodesource.com
 https://debe9623.ghelper.me
 https://deckforge.gtio.work
+https://decomytree.link
 https://decrypt.co
 https://dedirock.cn
 https://dedust.io
@@ -6529,6 +6531,7 @@ https://merge.zabc.net
 https://merlinblog.xyz
 https://messengerlivec26.iranlms.ir
 https://meta-7fk.pages.dev
+https://meta.appinn.net
 https://meta.wikimedia.org
 https://metalbear.com
 https://metallb.universe.tf
@@ -6735,6 +6738,7 @@ https://my.f-secure.com
 https://my.f5.com
 https://my.files.ir
 https://my.filestash.ir
+https://my.hknet.co
 https://my.hxcq.cc
 https://my.jetfast.dev
 https://my.kei.one
@@ -8173,6 +8177,7 @@ https://sharecuts.cn
 https://sharepoint.handsontek.net
 https://sharkjc.cc
 https://shattered.io
+https://shazanzaidi.com
 https://shb.tyreo.cn
 https://shecan.ir
 https://sheepcloud.xyz
@@ -9764,6 +9769,7 @@ https://vot.981176.xyz
 https://vox.nockserv.cloud
 https://voxcpm.com
 https://vp3.yysyy.online
+https://vpaste.app
 https://vpiv.ing
 https://vpn-1yo.pages.dev
 https://vpn-4.tgvpnbot.com:3296
