@@ -330,6 +330,7 @@ http://docs.z.ai
 http://dopebox.to
 http://dopr.rehan-iogsar.ir:4680
 http://down.dxiazaicc.com
+http://down.kanqiu855.com
 http://download.cirros-cloud.net
 http://download.oracle.com
 http://download.riferoser.icu:56594
@@ -4165,6 +4166,7 @@ https://docs.bolt.cm
 https://docs.bot.elpsy.cn
 https://docs.browserbase.com
 https://docs.bunkerweb.io
+https://docs.byteplus.com
 https://docs.ceph.com
 https://docs.cfw.lbyczf.com
 https://docs.cherry-ai.com
@@ -5564,6 +5566,7 @@ https://if.everlife.day
 https://ifaner.dd94wan.com
 https://ifconfig.me
 https://ifdian.net
+https://igaojin.me
 https://igdux.top
 https://igghelper.com
 https://ihambook.ir
@@ -6033,6 +6036,7 @@ https://krillapps.com
 https://krita.org
 https://krlutn.tckqxx.com
 https://kronos.plan9-dns.com
+https://kskbl.taiji.lol
 https://ktm.qeayr.cn
 https://ktm001.top
 https://ktmcloud.cc
@@ -7121,6 +7125,7 @@ https://onejailbreak.com
 https://onelighter.site
 https://onelink.to
 https://online.jobtool.cn
+https://online.teaart.one
 https://onlines7.top
 https://onlinesim.io
 https://onlysub.mjurl.com
@@ -7283,6 +7288,7 @@ https://paolu.pics
 https://paper.dropbox.com
 https://paperwhisper.com
 https://pars.show
+https://parspremium.ir
 https://parsroute.net
 https://parsuptime.com
 https://parsvip0.sbs:8443
@@ -7370,6 +7376,7 @@ https://pianyijichang.com
 https://picdone.com
 https://pichoro.horosama.com
 https://pickitup247.com
+https://pickle.com
 https://picsart.com
 https://picx.xpoet.cn
 https://pierre.computer
@@ -10869,6 +10876,7 @@ https://www.lirensr.com
 https://www.liulianvpn.org
 https://www.lizhi.io
 https://www.ljyyds.top
+https://www.lmjg.cc
 https://www.locarnofestival.ch
 https://www.logicjake.xyz
 https://www.logitech.com
