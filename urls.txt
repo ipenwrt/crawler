@@ -728,6 +728,7 @@ http://oooooo.oooooo.buzz:37409
 http://oooooo.oooooo.buzz:38303
 http://oooooo.oooooo.buzz:409
 http://oooooo.oooooo.buzz:833
+http://opcfoundation.org
 http://open.qianmi.com
 http://open.weibo.com
 http://openai.com
@@ -7376,6 +7377,7 @@ https://photos.caixin.com
 https://php.404003.xyz
 https://phwalls.com
 https://phwcj2gq8zigg.pro
+https://pi.dev
 https://pianyi.jiediandingyuejiji.homes
 https://pianyi.sub.sub.subsub123456789.com
 https://pianyijc.xyz
@@ -7531,6 +7533,7 @@ https://pro.ant.design
 https://pro.losadhwselfff2332dasd.xyz
 https://pro.m.jd.com
 https://pro.v2spacex.xyz
+https://pro.wlkjcloud.cv
 https://pro.xn--l9qyaz082a.cn
 https://proa.xn--l9qyaz082a.cn
 https://prob.xn--l9qyaz082a.cn
@@ -9826,6 +9829,7 @@ https://vpn.yuzhe.cc.cd
 https://vpn6688.com
 https://vpnalert.com
 https://vpnfast.online
+https://vpngate.net
 https://vpngiare.net
 https://vpnhack.com
 https://vpnsatoshi.com
@@ -11334,6 +11338,7 @@ https://www.suncloud.fun
 https://www.sunmao-design.top
 https://www.superlist.com
 https://www.supertechfans.com
+https://www.surfsense.com
 https://www.suxieban.com
 https://www.svpn.asia
 https://www.swifdoo.com
@@ -11682,6 +11687,7 @@ https://www.zmonster.me
 https://www.zmrenwu.com
 https://www.zoomit.ir
 https://www.zoomon.ir
+https://www.zotero.org
 https://www.zpubtb.vip:9081
 https://www.ztcloud.xyz
 https://www.zte.com.cn
