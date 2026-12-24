@@ -605,6 +605,7 @@ http://leviko-de8397.shopingggg.ir:19999
 http://leviko-fr5418.shopingggg.ir:19999
 http://leviko-fr8064.shopingggg.ir:19999
 http://leviko-it0888.shopingggg.ir:19999
+http://leviko-ro5240.shopingggg.ir:19999
 http://leviko-sg1123.shopingggg.ir:19999
 http://leviko-sg3477.shopingggg.ir:19999
 http://leviko-sg9462.shopingggg.ir:19999
@@ -981,6 +982,7 @@ http://trojan.burgerip.co.uk
 http://troubles.md
 http://trtn.fusetea.ir:4050
 http://try.powerjob.tech
+http://tt.vg
 http://tuboshu.xyz
 http://tuns.rupfem.ir:8080
 http://tutorialzine.com
@@ -3667,6 +3669,7 @@ https://copy.sh
 https://copyq.readthedocs.io
 https://cordys.cn
 https://coreos.com
+https://coresandcents.co
 https://coreyja.com
 https://corich.cc
 https://coronavirus.jhu.edu
@@ -4613,6 +4616,7 @@ https://engineering.atspotify.com
 https://engineering.fb.com
 https://engineering.indeedblog.com
 https://env-00jxgas7e2fy-static.normal.cloudstatic.cn
+https://eol.jsc.nasa.gov
 https://ep.0318.cyou
 https://epclub.xyz
 https://epg.112114.xyz
@@ -5440,6 +5444,7 @@ https://hooks.slack.com
 https://hooshio.com
 https://hootfun.top
 https://hop1.zv8zrbffhh.workers.dev
+https://hopfort.busoft.cn
 https://hopfoxvpn.com
 https://hoshinonetwork.xx.kg
 https://host.ssrbox.com
@@ -6558,6 +6563,7 @@ https://meta.appinn.net
 https://meta.wikimedia.org
 https://metalbear.com
 https://metallb.universe.tf
+https://metatool.app
 https://metersphere.io
 https://metr.org
 https://mfbot.tcip.top
@@ -6802,6 +6808,7 @@ https://myfriendsandi.xyz
 https://myheritage.com
 https://myiphide.com
 https://myket.ir
+https://mykin.id
 https://myko.buzz
 https://mylearn.oracle.com
 https://mymy.lanyanyun.co
@@ -7360,6 +7367,7 @@ https://people.centos.org
 https://people.com
 https://people.debian.org
 https://people.gnome.org
+https://perchance.org
 https://perf.rust-lang.org
 https://persepolis.getty.edu
 https://persianasports.com
@@ -8240,6 +8248,7 @@ https://shouyeren.uk
 https://shp.ee
 https://shrtm.nu
 https://shrty.me
+https://shshjsidi.pages.dev
 https://shsub001.dingzhi01.cfd
 https://shua.leyz.top
 https://shuiguo60.top
@@ -8518,6 +8527,7 @@ https://sub-all-service.shop
 https://sub-apcra7g8b9andpfv.z01.azurefd.net
 https://sub-api.seeu-u.com
 https://sub-bgp1.jsmao.cloud:9008
+https://sub-cdn.xyn.lgbt
 https://sub-cdn1.apqiang.com
 https://sub-free-1.gmkeji.ggff.net
 https://sub-g1.gogoo.work
@@ -9207,6 +9217,7 @@ https://tcptest.cn
 https://tcxf.hssl8088.icu
 https://tdmmo.xyz
 https://te.tuotuoyun.fyi
+https://teacrumb.click
 https://teapawt.org
 https://tecentapi.yunqing.work
 https://tech.channable.com
@@ -9237,6 +9248,7 @@ https://temp-mail.io
 https://temp-mail.org
 https://temp.tf
 https://tempmail.plus
+https://tempmail.world
 https://tempmail100.com
 https://tempr.email
 https://tenapi.cn
@@ -10272,6 +10284,7 @@ https://www.blackberry.com
 https://www.bland.ai
 https://www.bleepingcomputer.com
 https://www.blindambition.co.uk
+https://www.blocktempo.com
 https://www.blogger.com
 https://www.bloomberg.com
 https://www.bm-link.com
