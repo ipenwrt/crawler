@@ -2092,6 +2092,7 @@ https://ai.17nas.com
 https://ai.aiguardcloud.tech
 https://ai.jiedianxielou.workers.dev
 https://ai.meta.com
+https://ai.pricememo.cn
 https://ai.prox.us.ci
 https://ai.ssrsub.com
 https://ai.tenorshare.com
@@ -3638,6 +3639,7 @@ https://connectivitycheck.gstatic.com
 https://connectivitycheck.platform.hicloud.com
 https://connectix.space
 https://console.airrail.work
+https://console.altare.gg
 https://console.aunoc.com
 https://console.cn-ping.asia
 https://console.easemob.com
@@ -4054,6 +4056,7 @@ https://dito.ph
 https://diygod.me
 https://dj.995677.xyz
 https://dj.taipeicity.news
+https://djdjdj-7wo.pages.dev
 https://djjc.cfd
 https://djnwh3du8fmc.top
 https://dk11.testdd.us.ci
@@ -5380,12 +5383,14 @@ https://hi.10010.dev
 https://hi94740.gitee.io
 https://hiddify.com
 https://hiddify0422.pages.dev
+https://hide.me
 https://hide.mn
 https://hidemy.name
 https://higgsfield.ai
 https://hikaripe-sc.hikaricalyx.com
 https://hiking.waymarkedtrails.org
 https://himalayas.app
+https://hindsight.ai
 https://hintsnet.com
 https://hitokoto.cn
 https://hivemoderation.com
@@ -5682,6 +5687,7 @@ https://ios.chat.openai.com
 https://iosninja.io
 https://iospifa.com
 https://ip-api.com
+https://ip-info.com
 https://ip.ikez.dpdns.org
 https://ip.net.coffee
 https://ip.skk.moe
@@ -10133,6 +10139,7 @@ https://www.233660.xyz
 https://www.267s.com
 https://www.30secondsofcode.org
 https://www.31465.cfd
+https://www.352187.xyz
 https://www.360vpn.org
 https://www.365ld87948.me
 https://www.36kr.com
@@ -10165,6 +10172,7 @@ https://www.accountkiller.com
 https://www.adobe.com
 https://www.affman.com.in
 https://www.ag-grid.com
+https://www.ahhhhfs.com
 https://www.aibase.com
 https://www.aico.nyc
 https://www.aiease.ai
@@ -10402,6 +10410,7 @@ https://www.coursera.org
 https://www.coze.com
 https://www.cra.ir
 https://www.craft.do
+https://www.craiyon.com
 https://www.crazygames.com
 https://www.crazymailing.com
 https://www.crew.icu
