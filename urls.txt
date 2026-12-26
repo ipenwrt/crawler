@@ -332,6 +332,7 @@ http://dopr.rehan-iogsar.ir:4680
 http://down.dxiazaicc.com
 http://down.kanqiu855.com
 http://down.kanqiu857.com
+http://down.kanqiu859.com
 http://download.cirros-cloud.net
 http://download.oracle.com
 http://download.riferoser.icu:56594
@@ -1391,6 +1392,7 @@ https://1.weijieyue.co
 https://1.xn--xc3ao8r.top
 https://1.zlwl.org
 https://1000userguide.com
+https://10080-64e.pages.dev
 https://101ghost.com
 https://1024tools.com
 https://10339983.ghelper.me
@@ -2647,6 +2649,7 @@ https://ask.xsccusm.com:8888
 https://askmanyai.cn
 https://aspoem.com
 https://assets-uat.ajio.ril.com
+https://assets.beejz.com
 https://assets.theregister.com
 https://asterweb.jpl.nasa.gov
 https://astro.build
@@ -2812,6 +2815,7 @@ https://bb22.dbcloud.sbs
 https://bbb.bm-dataprotect.ch
 https://bbb.flylink.cyou
 https://bbb.ssy75.xyz
+https://bbc.in
 https://bbec.cc
 https://bbg.bbgjc.cc
 https://bbghy.00890604.xyz
@@ -3441,6 +3445,7 @@ https://ckxxapp.ckxx.net
 https://claimd.geo-drops.com
 https://clang.llvm.org
 https://clarityai.co
+https://clash-sub-4bu.pages.dev
 https://clash.20101103.xyz
 https://clash.221207.xyz
 https://clash.jctaoo.site
@@ -3713,6 +3718,7 @@ https://csgo.fask511.cfd
 https://csgo1.fask511.cfd
 https://cshjc.xz61.cn
 https://csicd782-isu.acyunv.buzz
+https://csproject-4lh.pages.dev
 https://csrc.nist.gov
 https://css-tricks.com
 https://csscoco.com
@@ -4050,6 +4056,7 @@ https://discover.swns.com
 https://discovery-center.cloud.sap
 https://discu.eu
 https://discuss-cn.bestxtools.com
+https://diskanalyzer.com
 https://distractionfreeapps.com
 https://disusdt.vip
 https://dito.ph
@@ -4394,6 +4401,7 @@ https://durovscode.com
 https://dvflxrsj0d0b.top
 https://dwz.cn
 https://dxapp.jmvks.cn
+https://dxdy.ch
 https://dxheua.dhkvfug.cn
 https://dxy1h.twiladaphne.ndjp.net
 https://dy-1.smjcdh.com
@@ -5582,6 +5590,7 @@ https://if.everlife.day
 https://ifaner.dd94wan.com
 https://ifconfig.me
 https://ifdian.net
+https://ifilo.net
 https://igaojin.me
 https://igdux.top
 https://igghelper.com
@@ -7041,6 +7050,7 @@ https://nodew.me
 https://nodeweekly.com
 https://nogin.djjc.cfd
 https://nohello.net
+https://nokeep.ai
 https://nolanlawson.com
 https://nomino.11hi8itbaf.workers.dev
 https://nomo.dafork.com
@@ -8058,6 +8068,7 @@ https://s3-us-west-2.amazonaws.com
 https://s3.amazonaws.com
 https://s3.pacy.cc
 https://s31.uupload.ir
+https://s33.picofile.com
 https://s33.uupload.ir
 https://s34.picofile.com
 https://s361775d8f8.62960722.cc
@@ -8085,6 +8096,7 @@ https://sajarin.com
 https://sakhtafzarmag.com
 https://sakuracat1203.xn--3iq226gfdb94q.com
 https://sakutto.ai
+https://salmoncloud.online
 https://salsa.debian.org
 https://samantel.ir
 https://sammyguru.com
@@ -9273,6 +9285,7 @@ https://test-zone-3axlnqnxuxze-1356608074.eo-edgefunctions.com
 https://test.989819.xyz
 https://test.com
 https://test.herokuapp.com
+https://test.nullmoss.com
 https://test.qhrgobull.fun
 https://test.stytch.com
 https://testcf.motherfuck.dpdns.org
@@ -9542,6 +9555,7 @@ https://uk.77777.bond
 https://uk.finance.yahoo.com
 https://umbilical5005.cnqq.de
 https://ume.la
+https://unbottled.ai
 https://unclutterapp.com
 https://uneasy.win
 https://unfiltered.adguard-dns.com
@@ -10604,6 +10618,7 @@ https://www.freecustom.email
 https://www.freedesktop.org
 https://www.freeflyingcloud.xyz
 https://www.freefq.com
+https://www.freemilk.ai
 https://www.freepik.com
 https://www.freeproxy.world
 https://www.freess.best
@@ -11304,6 +11319,7 @@ https://www.shuge.org
 https://www.shuyz.com
 https://www.siderolabs.com
 https://www.sigma-global.com
+https://www.siliconreport.com
 https://www.silvergames.com
 https://www.sismics.com
 https://www.sixyin.com
