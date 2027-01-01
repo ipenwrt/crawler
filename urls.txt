@@ -53,6 +53,7 @@ http://S23.fusetea.ir:2089
 http://Telegram.iRoV2ray.lol
 http://Tiny-ShADow-2432.QuillYPaNeL26.woRKers.dev
 http://Wizwiz.miox.sbs
+http://a-3f5364904830.cuivert.ir:443
 http://a.0123456789.us.kg
 http://a.62-us.com
 http://a.b6v.cn
@@ -600,13 +601,18 @@ http://leviko-ch0322.shopingggg.ir:19999
 http://leviko-ch4470.shopingggg.ir:19999
 http://leviko-ch7340.shopingggg.ir:19999
 http://leviko-ch8009.shopingggg.ir:19999
+http://leviko-ch8688.shopingggg.ir:19999
 http://leviko-ch9924.shopingggg.ir:19999
 http://leviko-ch9937.shopingggg.ir:19999
 http://leviko-de3729.shopingggg.ir:19999
 http://leviko-de8397.shopingggg.ir:19999
 http://leviko-fr5418.shopingggg.ir:19999
 http://leviko-fr8064.shopingggg.ir:19999
+http://leviko-fr9789.shopingggg.ir:19999
 http://leviko-it0888.shopingggg.ir:19999
+http://leviko-nl1782.shopingggg.ir:19999
+http://leviko-nl8644.shopingggg.ir:19999
+http://leviko-nl9590.shopingggg.ir:19999
 http://leviko-ro5240.shopingggg.ir:19999
 http://leviko-sg1123.shopingggg.ir:19999
 http://leviko-sg3477.shopingggg.ir:19999
@@ -2031,6 +2037,7 @@ https://acombcom.cn
 https://acsub.kyapi.xyz
 https://act.qzone.qq.com
 https://acx3s.gardenparty.one
+https://ad.zstarzzz.cc
 https://ad1b0156.ghelper.me
 https://ad62e717.ghelper.me
 https://adblock.doh.mullvad.net
@@ -4577,6 +4584,7 @@ https://eddy1.snow00.us
 https://edfd8348.ghelper.me
 https://edg-2oo.pages.dev
 https://edge-x.me
+https://edge.hankli1214.xyz
 https://edgeonereclaim.ikkt.cn
 https://edget.269228.dpdns.org
 https://edgetunnel-cmliu.lyqnihao.dpdns.org
@@ -5567,6 +5575,7 @@ https://i.fei.best
 https://i.huangshang.bond
 https://i.ifeng.com
 https://i.imgs.ovh
+https://i.insider.com
 https://i.passcloud.xyz
 https://i.roc-2021.ggff.net
 https://i.stack.imgur.com
@@ -6601,6 +6610,7 @@ https://mengbaihe.tmall.com
 https://meoo.com
 https://meoovpn.net
 https://mercedes1208.xn--3iq226gfdb94q.com
+https://mercure.rocks
 https://merge.zabc.net
 https://merlinblog.xyz
 https://meshwallet.onelink.me
@@ -6739,6 +6749,7 @@ https://moneyeasilyxfd.top
 https://monica.im
 https://monkeys.cafe
 https://monzo.com
+https://mooth.ai
 https://morerss.com
 https://morphe-patches.software
 https://morphe.software
@@ -7691,6 +7702,7 @@ https://pumpkinsinfo.top
 https://punica.ml
 https://punkmovie.xyz
 https://punkpaste.ir
+https://punyo.top
 https://pur.xkg09s1a1b.workers.dev
 https://puredns.org
 https://purge.jsdelivr.net
@@ -8180,6 +8192,7 @@ https://schiffer.tech
 https://science.caixin.com
 https://science.colacloud.net
 https://science.org
+https://science.slashdot.org
 https://scmscjmvjs.583838.xyz
 https://scnet.ir
 https://scrapling.readthedocs.io
@@ -8863,6 +8876,7 @@ https://sub.venurax.xyz
 https://sub.verybigball.org
 https://sub.viefast.vn
 https://sub.vip.sd
+https://sub.vip2028.online
 https://sub.vlessfo.ru
 https://sub.vpntz.com
 https://sub.vvcloud.us.kg
@@ -10908,6 +10922,7 @@ https://www.kimi.ai
 https://www.kimi.com
 https://www.kindle8.cc
 https://www.kitslabs.com
+https://www.kiwidoc.app
 https://www.kjdsyun.com
 https://www.kkidc.com
 https://www.kodak.com
